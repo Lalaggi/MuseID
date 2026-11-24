@@ -1,0 +1,27 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Downloaded model weights (re-downloaded with `museid download-models`)
+models/
+
+# Runtime uploads / generated reports
+uploads/
+outputs/
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.ogg
+*.opus
+
+# Tooling
+.pytest_cache/
+.ruff_cache/

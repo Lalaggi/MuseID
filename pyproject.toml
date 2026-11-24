@@ -1,0 +1,49 @@
+[project]
+name = "museid"
+version = "0.1.0"
+description = "Local music intelligence: key, genre, tempo, time signature and more from an audio file"
+authors = [
+    { name = "Ellie Wells", email = "elilovescomputers@gmail.com" }
+]
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "essentia-tensorflow==2.1b6.dev1389",
+    "fastapi>=0.128.0",
+    "httpx>=0.28.0",
+    "librosa>=1.0.0",
+    "numpy>=1.26,<3",
+    "pydantic>=2.10.0",
+    "python-multipart>=0.0.20",
+    "rich>=14.0.0",
+    "scipy>=1.11.0",
+    "soundfile>=0.13.0",
+    "tensorflow==2.21.0",
+    "typer>=0.20.0",
+    "uvicorn[standard]>=0.38.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+    "ruff>=0.9.0",
+]
+
+[project.scripts]
+museid = "museid.cli:main"
+museid-serve = "museid.web:main"
+
+[build-system]
+requires = ["uv_build>=0.12.1,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+
