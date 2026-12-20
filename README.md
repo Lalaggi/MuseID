@@ -203,13 +203,24 @@ by the Music Technology Group, Universitat Pompeu Fabra:
 - MTG-Jamendo instrument (`mtg_jamendo_instrument-discogs-effnet-1`, 40 tags)
 - TempoCNN / DeepTemp (`deeptemp-k16-3`)
 
-**License:** the MuseID code in this repository is MIT-licensed (see
-[LICENSE](LICENSE)). The model weights and their training data are published by
-MTG-UPF under **CC BY-NC-SA 4.0** (non-commercial, share-alike, attribution).
-Check the linked model pages before using MuseID commercially. The weights are
-downloaded at runtime and are not redistributed in this repository. Each weight
-is verified against a pinned SHA-256 digest in
-[`src/museid/models.py`](src/museid/models.py).
+**License:** three separate components, three separate licenses:
+
+- **MuseID code** (this repo): MIT — see [LICENSE](LICENSE).
+- **Essentia library** (the `essentia-tensorflow` dependency): **AGPLv3**
+  for non-commercial use, from MTG-UPF. It is installed as a separate package
+  and is not redistributed by this repo; if you distribute a bundled build
+  combining MuseID with Essentia, AGPL terms apply to that combined
+  distribution. MTG also sells commercial Essentia licenses.
+- **Model weights and their training data**: published by MTG-UPF under
+  **CC BY-NC-SA 4.0** (non-commercial, share-alike, attribution). They are
+  downloaded at runtime and are not redistributed in this repository; each
+  weight is verified against a pinned SHA-256 digest in
+  [`src/museid/models.py`](src/museid/models.py).
+
+So the MIT code license does not clear commercial use of the models: using
+MuseID with these weights commercially requires MTG's permission (a
+proprietary license). See MTG's
+[licensing page](https://essentia.upf.edu/licensing_information.html).
 
 Model cache location: `./models` by default, or `$MUSEID_MODELS_DIR`.
 
