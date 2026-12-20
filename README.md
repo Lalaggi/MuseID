@@ -203,7 +203,8 @@ by the Music Technology Group, Universitat Pompeu Fabra:
 - MTG-Jamendo instrument (`mtg_jamendo_instrument-discogs-effnet-1`, 40 tags)
 - TempoCNN / DeepTemp (`deeptemp-k16-3`)
 
-**License:** the model weights and their training data are published by
+**License:** the MuseID code in this repository is MIT-licensed (see
+[LICENSE](LICENSE)). The model weights and their training data are published by
 MTG-UPF under **CC BY-NC-SA 4.0** (non-commercial, share-alike, attribution).
 Check the linked model pages before using MuseID commercially. The weights are
 downloaded at runtime and are not redistributed in this repository. Each weight
